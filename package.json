@@ -1,6 +1,13 @@
 {
   "name": "ai-survival-store",
   "version": "0.1.0",
+  "description": "Gamified digital-service storefront run by an AI agent: Next.js, Supabase, Gemini, PayOS/VietQR and an autonomous Telegram-controlled daemon.",
+  "homepage": "https://ai-survival-store.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hoangmanhtruong-uet-dev/ai-survival-store.git"
+  },
+  "author": "Hoàng Mạnh Trường",
   "private": true,
   "scripts": {
     "dev": "next dev",

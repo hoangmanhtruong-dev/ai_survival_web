@@ -66,8 +66,8 @@ sudo npm install -g pm2
 
 ```bash
 # 1. Clone repository về VPS
-git clone <URL_REPO_GITHUB_CỦA_BẠN>
-cd "AI Survival Store"
+git clone https://github.com/hoangmanhtruong-uet-dev/ai-survival-store.git
+cd ai-survival-store
 
 # 2. Tạo file cấu hình .env.local
 nano .env.local
@@ -150,11 +150,12 @@ npm run deploy
 
 | Chu kỳ | Tên Tác Vụ | Hành Động Tự Động Của Mèo |
 | :--- | :--- | :--- |
+| **Mỗi 3 phút** | **Cày thuê (Custom Task)** | Quét và xử lý đơn hàng `CUSTOM-TASK` của khách. |
+| **Mỗi 4 giờ** | **Phân tích thị trường** | Quét xu hướng và gửi đề xuất sản phẩm về Telegram để duyệt. |
+| **09:00 mỗi ngày** | **Nhắc bảo trì** | Kiểm tra lịch nhắc cập nhật theo chu kỳ 7 ngày. |
 | **Mỗi 30 phút** | **Nhịp sống (Hunger Decay)** | Giảm 2% độ no. Nếu độ no `< 35%`, tự động gọi Gemini soạn câu thoại cầu xin bi thương bắn lên Live Terminal web. |
 | **Mỗi 6 tiếng** | **Kích cầu (Flash Sale)** | Quét đơn hàng trong 6h qua. Nếu ế ẩm không có đơn, tự động tung thông báo Giờ Vàng Flash Sale lên web và báo Telegram. |
 | **21:00 mỗi ngày** | **AI Viral Content** | Tổng hợp số tiền kiếm được trong ngày -> Soạn sẵn bài đăng Threads/FB + Kịch bản TikTok 30s -> Bắn vào Telegram để bạn 1-click copy đăng mạng xã hội. |
-| **Mỗi 3 ngày (10:00)** | **Tự dev sản phẩm mới** | Gemini Pro tự nghĩ ý tưởng tài liệu/cheat-sheet mới -> Tự nạp sản phẩm vào Storefront trên web -> Báo Telegram. |
-
 ---
 
 ## 🤖 BƯỚC NÂNG CAO: TÍCH HỢP ANTIGRAVITY CLI (TỰ CODE QUA TELEGRAM /code)
