@@ -66,7 +66,7 @@ sudo npm install -g pm2
 
 ```bash
 # 1. Clone repository về VPS
-git clone https://github.com/hoangmanhtruong-uet-dev/ai-survival-store.git
+git clone https://github.com/hoangmanhtruong-dev/ai-survival-store.git
 cd ai-survival-store
 
 # 2. Tạo file cấu hình .env.local

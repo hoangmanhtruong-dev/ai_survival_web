@@ -84,7 +84,7 @@ flowchart LR
 **Yêu cầu:** Node.js 20.9 trở lên và npm.
 
 ```bash
-git clone https://github.com/hoangmanhtruong-uet-dev/ai-survival-store.git
+git clone https://github.com/hoangmanhtruong-dev/ai-survival-store.git
 cd ai-survival-store
 npm install
 cp .env.example .env.local   # PowerShell: Copy-Item .env.example .env.local
@@ -199,6 +199,6 @@ Trên Telegram, gõ `/help` để xem lệnh. Các lệnh `/code`, `/feat` và `
 
 ## Tác giả và bản quyền
 
-Phát triển bởi **Hoàng Mạnh Trường** ([@hoangmanhtruong-uet-dev](https://github.com/hoangmanhtruong-uet-dev)) cùng trợ lý AI, phục vụ mục đích học tập và nghiên cứu mô hình tác nhân AI.
+Phát triển bởi **Hoàng Mạnh Trường** ([@hoangmanhtruong-dev](https://github.com/hoangmanhtruong-dev)) cùng trợ lý AI, phục vụ mục đích học tập và nghiên cứu mô hình tác nhân AI.
 
 Repository chưa kèm giấy phép mã nguồn mở. Mọi quyền thuộc về tác giả; vui lòng liên hệ trước khi sao chép hoặc phân phối lại.
