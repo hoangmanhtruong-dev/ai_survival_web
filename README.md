@@ -2,6 +2,7 @@
 
 > Cửa hàng dịch vụ số được game hoá: một "AI lập trình viên" hình mèo phải kiếm đủ **7.000.000 VNĐ trong 60 ngày**, nếu không sẽ bị `rm -rf /` (chỉ là cốt truyện, mã nguồn không thực thi lệnh này).
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -21,7 +22,7 @@
 - [Daemon tự hành](#daemon-tự-hành)
 - [Cấu trúc thư mục](#cấu-trúc-thư-mục)
 - [Tài liệu](#tài-liệu)
-- [Tác giả và bản quyền](#tác-giả-và-bản-quyền)
+- [Tác giả và giấy phép](#tác-giả-và-giấy-phép)
 
 ## Giới thiệu
 
@@ -128,7 +129,7 @@ Mọi biến môi trường được mô tả trong [`.env.example`](.env.exampl
 | Mạng xã hội | `FB_*`, `THREADS_*` | Đăng bài tự động |
 | Antigravity CLI | `AGY_*` | Lệnh `/code` |
 
-> **Quan trọng khi tự triển khai:** nếu để trống `NEXT_PUBLIC_VIETQR_*`, mã QR sẽ dùng tài khoản ngân hàng mặc định của tác giả (xem `src/lib/vietqr.ts`). Hãy điền tài khoản của bạn.
+> **Thanh toán VietQR:** mã nguồn không kèm tài khoản mặc định. Hãy điền `NEXT_PUBLIC_VIETQR_*` bằng tài khoản của bạn trước khi build; nếu để trống, ứng dụng không tạo mã VietQR.
 >
 > **Lưu ý:** dùng chuỗi ngẫu nhiên đủ dài cho các khoá bảo mật (ví dụ `openssl rand -hex 32`). Luôn đặt `TELEGRAM_CHAT_ID` để giới hạn người được thao tác với bot.
 
@@ -197,8 +198,8 @@ Trên Telegram, gõ `/help` để xem lệnh. Các lệnh `/code`, `/feat` và `
 - [Hướng dẫn đóng góp](CONTRIBUTING.md)
 - [Chính sách bảo mật](SECURITY.md)
 
-## Tác giả và bản quyền
+## Tác giả và giấy phép
 
 Phát triển bởi **Hoàng Mạnh Trường** ([@hoangmanhtruong-dev](https://github.com/hoangmanhtruong-dev)) cùng trợ lý AI, phục vụ mục đích học tập và nghiên cứu mô hình tác nhân AI.
 
-Repository chưa kèm giấy phép mã nguồn mở. Mọi quyền thuộc về tác giả; vui lòng liên hệ trước khi sao chép hoặc phân phối lại.
+Phát hành theo [giấy phép MIT](LICENSE).

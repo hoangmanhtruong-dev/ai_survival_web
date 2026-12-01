@@ -86,7 +86,7 @@ export async function createPayOSPaymentLink(
     const rawLink = paymentLink as any;
     const bin = rawLink.bin || '970422';
     const accountNumber = rawLink.accountNumber;
-    const accountName = rawLink.accountName || 'HOANG MANH TRUONG';
+    const accountName = rawLink.accountName || '';
 
     // Tạo link ảnh VietQR chuẩn hiển thị trực tiếp trỏ vào số tài khoản PayOS
     let directQrUrl = '';

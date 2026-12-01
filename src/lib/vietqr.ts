@@ -1,8 +1,8 @@
 import { Buffer } from 'buffer';
 
-const BANK_ID = process.env.NEXT_PUBLIC_VIETQR_BANK_ID || 'MBBank';
-const ACCOUNT_NO = process.env.NEXT_PUBLIC_VIETQR_ACCOUNT_NO || '01012076666';
-const ACCOUNT_NAME = process.env.NEXT_PUBLIC_VIETQR_ACCOUNT_NAME || 'HOANG MANH TRUONG';
+const BANK_ID = process.env.NEXT_PUBLIC_VIETQR_BANK_ID || '';
+const ACCOUNT_NO = process.env.NEXT_PUBLIC_VIETQR_ACCOUNT_NO || '';
+const ACCOUNT_NAME = process.env.NEXT_PUBLIC_VIETQR_ACCOUNT_NAME || '';
 
 export function getBankConfig() {
   return {
@@ -19,6 +19,8 @@ export function getBankConfig() {
 export function generateVietQRUrl(amount: number, orderCode: string): string {
   const cleanBankId = BANK_ID.trim();
   const cleanAccountNo = ACCOUNT_NO.trim();
+  // Chưa cấu hình tài khoản nhận tiền thì không sinh link QR
+  if (!cleanBankId || !cleanAccountNo) return '';
   const cleanAccountName = encodeURIComponent(ACCOUNT_NAME.trim());
   const cleanOrderCode = encodeURIComponent(orderCode.trim());
 

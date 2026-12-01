@@ -8,6 +8,7 @@
     "url": "git+https://github.com/hoangmanhtruong-dev/ai-survival-store.git"
   },
   "author": "Hoàng Mạnh Trường",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "dev": "next dev",
